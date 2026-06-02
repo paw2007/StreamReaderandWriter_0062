@@ -12,3 +12,9 @@ int main()
     cout << "Masukkan nama file: ";
     cin >> NamaFile;
 
+    //membuat input untuk menangkap nama file
+    ofstream outfile;
+    //menunjuk ke sebuah nama file dengan ekstensi txt
+    outfile.open("D:\\contoh" + NamaFile + ".txt", ios::out);
+
+ 
