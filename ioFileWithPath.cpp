@@ -17,4 +17,10 @@ int main()
     //menunjuk ke sebuah nama file dengan ekstensi txt
     outfile.open("D:\\contoh" + NamaFile + ".txt", ios::out);
 
- 
+    cout << ">= Menulis file, \'q\' untuk keluar" << endl;
+
+    //menulis untuk menulis isi file
+    ofstream outfile2;
+    //menunjuk ke sebuah nama file dengan ekstensi txt
+    outfile.open("D:\\contoh" + NamaFile + ".txt", ios::out);
+
